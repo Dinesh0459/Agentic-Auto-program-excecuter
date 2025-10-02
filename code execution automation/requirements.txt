@@ -1,0 +1,8 @@
+langchain
+transformers
+torch
+accelerate
+requests
+docker
+python-dotenv
+ipython
